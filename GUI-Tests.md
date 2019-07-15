@@ -12,7 +12,7 @@ This section is about setting up and running FeatureIDE GUI-Tests. FeatureIDE GU
 
 ## 1. Setup Eclipse
 
-1. Download [Eclipse Neon RCP](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neon3).
+1. Download [Eclipse Neon RCP](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neon3) or the prepacked [Eclipse RPCTT](https://www.eclipse.org/rcptt/download/)
 2. Open Eclipse -> Help -> Eclipse Marketplace -> Search for ```RCPTT``` and Install ```RCPTT - Eclipse UI Testing Tool```.
 3. (optional, for c++ user) Open Eclipse -> Help -> Eclipse Marketplace -> Search for ```CDT``` and Install ```Eclipse C/C++ IDE CDT 9.2```.
 4. Import all FeatureIDE projects into the workspace.
