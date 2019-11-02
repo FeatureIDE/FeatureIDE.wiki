@@ -9,7 +9,8 @@
 
 1. You do not need to configure Eclipse yourself. We have prepackaged versions for all operating systems available on [our website]( https://featureide.github.io/#download). Download the latest version of "Eclipse with FeatureIDE, JDT, CDT, and AJDT". If you want to create your own version, or find out how we created these, check out the [FeatureIDE Installation and Update](https://github.com/FeatureIDE/FeatureIDE/wiki/FeatureIDE-Installation-and-Update) wiki page. 
 
-2. Unzip eclipse into a folder where you have full permissions (it is recommended not to use the "program files" folder) 
+2. Unzip eclipse into a folder where you have full permissions (it is recommended not to use the "program files" folder). If you did not get a prepackaged version, as recommended in step 1, **make sure you have FeatureIDE, CDT, and AJDT installed** before continuing.
+
 3. Create shortcut to start eclipse with the folowing VM options:
  
    `- vmargs -Duser.name="Name Surname"`
