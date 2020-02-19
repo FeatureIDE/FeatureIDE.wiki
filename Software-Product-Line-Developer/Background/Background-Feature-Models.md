@@ -2,7 +2,7 @@
 [**HOME**](https://github.com/FeatureIDE/FeatureIDE/wiki) < [**Software Product Line Developer**](https://github.com/FeatureIDE/FeatureIDE/wiki/Software-Product-Line-Developer) < [**Background**](https://github.com/FeatureIDE/FeatureIDE/wiki/Background)
 
 <!-- Introduction -->
-under construction
+Here is an overview over the used terminology for features and related structures in FeatureIDE.
 
 <!-- Feature States -->
 
