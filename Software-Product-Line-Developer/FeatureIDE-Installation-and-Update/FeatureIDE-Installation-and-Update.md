@@ -2,7 +2,7 @@
 [**HOME**](https://github.com/FeatureIDE/FeatureIDE/wiki) < [**Software Product Line Developer**](https://github.com/FeatureIDE/FeatureIDE/wiki/Software-Product-Line-Developer)
 
 <!-- Introduction -->
-In the following, we give brief introduction how we prepare pre-packaged versions of Eclipse for our [website](https://featureide.github.io/#download). In case we have already a version for your operating system, you can use it instead of the instructions below to save time. In case you have another operating system or want to setup the Eclipse on your own, you might want to use the following instructions.
+In the following, we give a brief introduction on how we prepare pre-packaged versions of Eclipse for our [website](https://featureide.github.io/#download). In case we already have a version for your operating system, you can use it instead of the instructions below to save time. In case you have another operating system or want to setup the Eclipse on your own, you might want to use the following instructions.
 
 We distinguish two pre-packaged versions for FeatureIDE. If you aim to use only feature model and configuration editor and you are not interested in the composition of artifacts (e.g., source code), scroll down. In case you aim to setup an Eclipse with all of FeatureIDE's functionality (including numerous composers), use the following instructions:
 
