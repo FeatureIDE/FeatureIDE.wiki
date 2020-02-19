@@ -2,7 +2,7 @@
 [**HOME**](https://github.com/FeatureIDE/FeatureIDE/wiki) < [**Software Product Line Developer**](https://github.com/FeatureIDE/FeatureIDE/wiki/Software-Product-Line-Developer)
 
 ### Software Product Lines
-Under construction. Please refer to [Wikipedia](https://en.wikipedia.org/wiki/Software_product_line).
+Under construction. Please refer to [Wikipedia](https://en.wikipedia.org/wiki/Software_product_line) in the meantime.
 
 ***
 
@@ -12,9 +12,9 @@ An overview over the used terminology for features and related structures used i
 ***
 
 ### Feature-Oriented Software Development
-Under construction. Please refer to [Wikipedia](https://en.wikipedia.org/wiki/Feature-oriented_programming).
+Under construction. Please refer to [Wikipedia](https://en.wikipedia.org/wiki/Feature-oriented_programming) in the meantime.
 
 ***
 
 ### Feature-Oriented Programming
-Under construction. Please refer to [Wikipedia](https://en.wikipedia.org/wiki/Feature-oriented_programming).
+Under construction. Please refer to [Wikipedia](https://en.wikipedia.org/wiki/Feature-oriented_programming) in the meantime.
