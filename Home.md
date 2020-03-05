@@ -24,7 +24,7 @@ There are three options the _prepackaged version_, installation from _Eclipse Ma
 ## Background
 
 * [Software Product Lines](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-Software-Product-Lines)
-* [Feature Models](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-Feature-Models)
+* [Feature Models](https://github.com/FeatureIDE/FeatureIDE/wiki/Background:-Feature-Models)
 * [Feature-Oriented Software Development (FOSD)](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-Feature-Oriented-Software-Development)
 * [Feature-Oriented Programming (FOP)](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-Feature-Oriented-Programming)
 
