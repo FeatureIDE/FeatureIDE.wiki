@@ -8,7 +8,7 @@ FeatureIDE is an Eclipse-based IDE that supports all phases of feature-oriented 
 # Use FeatureIDE
 
 ## Installation and Update
-There are three options the _prepackaged version_, installation from _Eclipse Marketplace_, installation from the _Update Site_.
+There are three options: downloading a _prepackaged version_, installation from _Eclipse Marketplace_, installation from the _Update Site_.
 
 * [Prepackaged version](https://featureide.github.io/#prepackaged-versions) [[step-by-step](https://github.com/FeatureIDE/FeatureIDE/wiki/Prepackaged-version:-step-by-step)]
 * [Eclipse Marketplace](https://featureide.github.io/#marketplace) [[step-by-step](https://github.com/FeatureIDE/FeatureIDE/wiki/Eclipse-Marketplace:-step-by-step)]
