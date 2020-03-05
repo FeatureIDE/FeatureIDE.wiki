@@ -8,7 +8,7 @@ If you currently don't have Eclipse installed, you might want to consider our [_
 
 * Navigate: _Help_ » _"Eclipse Marketplace"_, search for _FeatureIDE_ and press _Install_
 
-![Screenshot Eclipse Marketplace 01](https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/images/eclipse_marketplace_sbs_01.png)
+<img alt="Screenshot Eclipse Marketplace 01" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/images/eclipse_marketplace_sbs_01.png" style="background-color:red" />
 
 * Choose the features you wish to install and press _Confirm_
 
