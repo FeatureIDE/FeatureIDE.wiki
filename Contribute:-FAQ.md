@@ -1,5 +1,5 @@
 <!-- Breadcrumb -->
-[**HOME**](https://github.com/FeatureIDE/FeatureIDE/wiki) < [**FeatureIDE Developer**](https://github.com/FeatureIDE/FeatureIDE/wiki/FeatureIDE-Developer)
+[**Back**](https://github.com/FeatureIDE/FeatureIDE/wiki#faq)
 
 <!-- Introduction -->
 
