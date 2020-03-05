@@ -2,17 +2,19 @@
 [**Installation and Update**](https://github.com/FeatureIDE/FeatureIDE/wiki#installation-and-update) » [**Eclipse Marketplace: step by step**](https://github.com/FeatureIDE/FeatureIDE/wiki/Eclipse-Marketplace:-step-by-step)
 
 <!-- Content -->
-* Start Eclipse
 
+* Start Eclipse
 If you currently don't have Eclipse installed, you might want to consider our [_Prepackaged version_](https://featureide.github.io/#prepackaged-versions) of Eclipse, already including FeatureIDE
 
 * Navigate: _Help_ » _"Eclipse Marketplace"_, search for _FeatureIDE_ and press _Install_
-
-<img alt="Screenshot Eclipse Marketplace 01" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/images/eclipse_marketplace_sbs_01.png" style="background-color:red" />
+<p align="center">
+<img src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/images/eclipse_marketplace_sbs_01.png" alt="Screenshot Eclipse Marketplace 01"></p>
 
 * Choose the features you wish to install and press _Confirm_
+<p align="center">
+<img src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/images/eclipse_marketplace_sbs_02.png" alt="Screenshot Eclipse Marketplace 02">
+</p>
 
-![Screenshot Eclipse Marketplace 02](https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/images/eclipse_marketplace_sbs_02.png)
 
 * You will be ask to review the license agreement, agree to it and press _Finish_
 
