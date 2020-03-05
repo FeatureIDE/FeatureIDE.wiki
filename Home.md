@@ -30,7 +30,7 @@ There are three options the _prepackaged version_, installation from _Eclipse Ma
 
 # Contribute to FeatureIDE
 
-## [FAQ](https://github.com/FeatureIDE/FeatureIDE/wiki/Contribute-FAQ)
+## [FAQ](https://github.com/FeatureIDE/FeatureIDE/wiki/Contribute:-FAQ)
 
 ## Getting started
 * [Preparing Eclipse](https://github.com/FeatureIDE/FeatureIDE/wiki/Preparing-Eclipse)
