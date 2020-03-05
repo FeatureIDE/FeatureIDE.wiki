@@ -1,6 +1,5 @@
 <!-- Breadcrumb -->
-[**HOME**](https://github.com/FeatureIDE/FeatureIDE/wiki) < [**FeatureIDE Developer**](https://github.com/FeatureIDE/FeatureIDE/wiki/FeatureIDE-Developer)
-
+[**Contribute to FeatureIDE**](https://github.com/FeatureIDE/FeatureIDE/wiki#contribute-to-featureide) » [**Contribute: FAQ**](https://github.com/FeatureIDE/FeatureIDE/wiki/Contribute:-FAQ)
 <!-- Introduction -->
 
 <!-- Outline -->
