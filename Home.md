@@ -23,10 +23,13 @@ There are three options: downloading a _prepackaged version_, installation from 
 
 ### Background
 
-* [Software Product Lines](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-Software-Product-Lines)
+<!-- * [Software Product Lines](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-Software-Product-Lines)-->
+* Software Product Lines
 * [Feature Models](https://github.com/FeatureIDE/FeatureIDE/wiki/Background:-Feature-Models)
-* [Feature-Oriented Software Development (FOSD)](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-Feature-Oriented-Software-Development)
-* [Feature-Oriented Programming (FOP)](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-Feature-Oriented-Programming)
+* Feature-Oriented Software Development (FOSD)
+* Feature-Oriented Programming (FOP)
+<!-- * [Feature-Oriented Software Development (FOSD)](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-Feature-Oriented-Software-Development) -->
+<!-- * [Feature-Oriented Programming (FOP)](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-Feature-Oriented-Programming) -->
 
 # Contribute to FeatureIDE
 
