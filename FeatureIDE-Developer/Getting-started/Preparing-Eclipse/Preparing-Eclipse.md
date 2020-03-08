@@ -1,9 +1,15 @@
 <!-- Breadcrumb -->
-[**HOME**](https://github.com/FeatureIDE/FeatureIDE/wiki) < [**FeatureIDE Developer**](https://github.com/FeatureIDE/FeatureIDE/wiki/FeatureIDE-Developer) < [**Getting started**](https://github.com/FeatureIDE/FeatureIDE/wiki/Getting-started)
+[**Getting started**](https://github.com/FeatureIDE/FeatureIDE/wiki#getting-started) » [**Preparing Eclipse**](https://github.com/FeatureIDE/FeatureIDE/wiki/Preparing-Eclipse)
 
 <!-- Introduction -->
-Setup guide to develop FeatureIDE and new extensions with eclipse
+Setup guide to develop FeatureIDE and new extensions with eclipse.
 
+### Quick navigation
+1. [Preparing Eclipse](https://github.com/FeatureIDE/FeatureIDE/wiki/Preparing-Eclipse#preparing-eclipse)
+2. [Getting FeatureIDE sources](https://github.com/FeatureIDE/FeatureIDE/wiki/Preparing-Eclipse#getting-featureide-sources)
+3. [Run configuration](https://github.com/FeatureIDE/FeatureIDE/wiki/Preparing-Eclipse#run-configuration)
+
+***
 
 ## Preparing Eclipse
 
