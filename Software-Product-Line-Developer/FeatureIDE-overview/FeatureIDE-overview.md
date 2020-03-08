@@ -1,5 +1,5 @@
 <!-- Breadcrumb -->
-[**HOME**](https://github.com/FeatureIDE/FeatureIDE/wiki) < [**Software Product Line Developer**](https://github.com/FeatureIDE/FeatureIDE/wiki/Software-Product-Line-Developer)
+[**FeatureIDE Overview**](https://github.com/FeatureIDE/FeatureIDE/wiki#featureide-overview) » [**Overview**](https://github.com/FeatureIDE/FeatureIDE/wiki/FeatureIDE-Overview)
 
 <!-- Introduction -->
 TODO: description
