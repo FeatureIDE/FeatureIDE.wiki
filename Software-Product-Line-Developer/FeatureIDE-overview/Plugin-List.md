@@ -1,13 +1,8 @@
 <!-- Breadcrumb -->
 [**FeatureIDE Overview**](https://github.com/FeatureIDE/FeatureIDE/wiki#featureide-overview) » [**Plugin List**](https://github.com/FeatureIDE/FeatureIDE/wiki/Plugin-List)
 
-<!-- Introduction -->
-under construction
-
-<!-- Outline -->
-
 <!-- Content -->
-Plugins
+### Plugins:
 
 * `de.ovgu.featureide.core` - common functionality of FeatureIDE: nature, builders, marker, common model, CollaborationModel/FSTModel
 * `de.ovgu.featureide.core.ahead` - composition plugin for AHEAD: mixin wrapper, parsing from AST, specific model, error propagation
@@ -19,7 +14,7 @@ Plugins
 * `de.ovgu.featureide.ui` - common UI: buttons, decorators, new project wizard
 * `de.ovgu.featureide.ui.doc` - Sheat cheets explaining the usage
 
-Other:
+### Other:
 
 * `plugins/de.ovgu.featureide.*` - a folder containing all FeatureIDE plugins
 * `lib/Ahead` - extension of AHEAD that is included as jar in the FeatureIDE_Core plugin
