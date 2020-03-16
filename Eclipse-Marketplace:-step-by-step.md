@@ -18,7 +18,7 @@ If you currently don't have Eclipse installed, you might want to consider our [_
 
 * You will be ask to review the license agreement, agree to it and press _Finish_
 
-* A "Security Warning" dialog will appear, since FeatureIDE is not an official Eclipse Plug-In, press _Install anyway_.
+* A "Security Warning" dialog will appear (we are working on signing FeatureIDE), in the meantime, please press _Install anyway_.
 
 * You will be prompted to restart Eclipse, do so to complete the installation
 
