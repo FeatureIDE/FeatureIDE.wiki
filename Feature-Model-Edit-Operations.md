@@ -1,3 +1,3 @@
 ## Deleting
-### Deleting by means of slicing
+### Deleting by Means of Slicing
 [Slicing](Background:-Slicing)
