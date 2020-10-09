@@ -1,3 +1,3 @@
 ## Deleting
 ### Deleting by Means of Slicing
-[Slicing](Background:-Slicing)
+[Slicing](https://github.com/FeatureIDE/FeatureIDE/wiki/Background:-Slicing)
