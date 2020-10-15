@@ -26,7 +26,7 @@ There are three options: downloading a _prepackaged version_, installation from 
 <!-- * [Software Product Lines](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-Software-Product-Lines)-->
 * Software Product Lines
 * [Feature Models](https://github.com/FeatureIDE/FeatureIDE/wiki/Background:-Feature-Models)
-* [Slicing](https://github.com/FeatureIDE/FeatureIDE/wiki/Background:-Slicing)
+* [Slicing](https://github.com/sjvie/FeatureIDE/wiki/Background:-Slicing)
 * Feature-Oriented Software Development (FOSD)
 * Feature-Oriented Programming (FOP)
 <!-- * [Feature-Oriented Software Development (FOSD)](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-Feature-Oriented-Software-Development) -->
