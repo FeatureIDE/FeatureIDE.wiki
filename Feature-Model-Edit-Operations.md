@@ -30,4 +30,12 @@ _Abstract\_0_ was added to keep the logic of the alternative group.
 #### A feature is the root of the feature diagram and has multiple children
 When deleting a root with multiple children a new single root is needed. When removing the root, there is no way to determine a new root among the children. Slicing will replace the former root with an abstract feature to preserve the propositional logic of the feature model.
 
+**Example:**
+
+![Deleting_slicing_constraints_after](https://github.com/sjvie/FeatureIDE/wiki/Assets/FeatureModelEditOperations/deleting_slicing_root_1.png)\
+After deleting the feature _Root_ using slicing: \
+![Deleting_slicing_constraints_after](https://github.com/sjvie/FeatureIDE/wiki/Assets/FeatureModelEditOperations/deleting_slicing_root2_2.png)\
+Abstract _NewRootFeature_ was added as no new single root could be determined.
+***
+
 For information on how slicing works, see [Slicing](https://github.com/FeatureIDE/FeatureIDE/wiki/Background:-Slicing).
