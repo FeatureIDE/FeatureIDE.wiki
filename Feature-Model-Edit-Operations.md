@@ -21,9 +21,9 @@ If the feature would simply be deleted and the children added onto the next feat
 
 **Example:**
 
-![Deleting_slicing_constraints_after](https://github.com/sjvie/FeatureIDE/wiki/Assets/FeatureModelEditOperations/deleting_slicing_group_1.png)\
+![Deleting_slicing_group_after](https://github.com/sjvie/FeatureIDE/wiki/Assets/FeatureModelEditOperations/deleting_slicing_group_1.png)\
 After deleting the feature _one_ using slicing: \
-![Deleting_slicing_constraints_after](https://github.com/sjvie/FeatureIDE/wiki/Assets/FeatureModelEditOperations/deleting_slicing_group_2.png)\
+![Deleting_slicing_group_after](https://github.com/sjvie/FeatureIDE/wiki/Assets/FeatureModelEditOperations/deleting_slicing_group_2.png)\
 _Abstract\_0_ was added to keep the logic of the alternative group.
 ***
 
@@ -32,9 +32,9 @@ When deleting a root with multiple children a new single root is needed. When re
 
 **Example:**
 
-![Deleting_slicing_constraints_after](https://github.com/sjvie/FeatureIDE/wiki/Assets/FeatureModelEditOperations/deleting_slicing_root_1.png)\
+![Deleting_slicing_root_before](https://github.com/sjvie/FeatureIDE/wiki/Assets/FeatureModelEditOperations/deleting_slicing_root_1.png)\
 After deleting the feature _Root_ using slicing: \
-![Deleting_slicing_constraints_after](https://github.com/sjvie/FeatureIDE/wiki/Assets/FeatureModelEditOperations/deleting_slicing_root2_2.png)\
+![Deleting_slicing_root_after](https://github.com/sjvie/FeatureIDE/wiki/Assets/FeatureModelEditOperations/deleting_slicing_root_2.png)\
 Abstract _NewRootFeature_ was added as no new single root could be determined.
 ***
 
