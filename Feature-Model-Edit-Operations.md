@@ -1,7 +1,9 @@
 ## Deleting
 ### Default Deleting
-By default, FeatureIDE will delete features by removing them and adding their children to their parent. This operation will only be used when the propositional logic of the feature model will not be affected. 
-PICTURE?
+By default, FeatureIDE will delete features by removing them and adding their children to their parent. This operation will only be used when the propositional logic of the feature model will not be affected. \
+If this can not be guaranteed, a dialog with further options will be shown: \
+![Deleting_dialog](https://github.com/sjvie/FeatureIDE/wiki/Assets/FeatureModelEditOperations/deleting_dialog.png)
+
 
 ### Deleting by Means of Slicing
 There are several reasons why slicing may be needed when deleting a feature.
