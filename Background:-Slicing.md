@@ -1,6 +1,14 @@
 <!-- Breadcrumb -->
 [**Background**](https://github.com/FeatureIDE/FeatureIDE/wiki#background) » [**Background: Slicing**](https://github.com/FeatureIDE/FeatureIDE/wiki/Background:-Slicing)
 
+# When is Slicing Used?
+
+* When deleting features from a feature model, slicing may be used to prevent undesirable effects. For more information see [Deleting](https://github.com/FeatureIDE/FeatureIDE/wiki/Feature-Model-Edit-Operations#deleting).
+
+* In the context menu of a feature model in the package explorer at **FeatureIDE > Slice Feature Model** a subset of features can be chosen. A new feature model with this subset will then be created using slicing.
+
+# What is Slicing?
+
 If you want to delete a feature that is contained in a constraint, then simply deleting the feature out of the constraint would change the propositional logic of the feature model. This is a use case for slicing.
 
 
