@@ -1,27 +1,8 @@
 <!-- Breadcrumb -->
 [**Background**](https://github.com/FeatureIDE/FeatureIDE/wiki#background) » [**Background: Slicing**](https://github.com/FeatureIDE/FeatureIDE/wiki/Background:-Slicing)
 
-<!-- Introduction -->
-This page will go over the reasons as to why you might want to use slicing and why it is useful. 
+If you want to delete a feature that is contained in a constraint, then simply deleting the feature out of the constraint would change the propositional logic of the feature model. This is a use case for slicing.\
+With slicing a feature model is modified to contain a subset of its previous features. The algorithm preserves as much of the propositional logic as possible by adding, removing and modifying constraints. This is achieved by converting the feature model to an equivalent propositional formula from which features are removed. The changes in this formula are then applied to the actual feature model. This can also lead to new abstract features or existing features being modified.\
+For more in-depth information about the slicing algorithm see [this paper](http://www.isf.cs.tu-bs.de/cms/team/thuem/papers/2016-SPLC-Krieter.pdf).
 
-
-#### A feature is contained in constraints
-If you want to delete a feature that is also contained in a (or several) constraint(s), then simply deleting the feature out of the constraint would change the logic of the diagram. However, if that feature is deleted through the means of slicing, then the logic will be changed as little as possible. If you want to know more about how exactly slicing works you can read up more on it [here](http://www.isf.cs.tu-bs.de/cms/team/thuem/papers/2016-SPLC-Krieter.pdf).
-
-#### A feature's children are an alternative/or group
-Deleting a feature that has an alternative-group/or-group as children. If the feature would simply be deleted and the children added onto the next feature above some additional function would be lost (however, there might be cases where this is what you want to do, hence an additional option exists). The deleted feature will be replaced by an abstract feature to keep the tree-hierarchy intact.
-
-#### A feature is the root of the feature diagram and has multiple children
-Deleting a root with multiple children will replace it with an abstract feature as the feature diagram needs a single root. 
-
-
-<!-- Examples --> 
-### Examples:
-
-* You want to delete a feature, that is not contained in a constraint and not a parent to an or-group or an alternative-group. This feature can be deleted without slicing.
-
-* You want to delete a feature that is contained in a (or several) constraint(s). You can choose to delete this feature by slicing. The constraint(s) the feature is contained in will be changed but the change will alter the underlying logic of the feature diagram as little as possible.
-
-* You want to delete a parent of an or-group or an alternative-group. You can choose to delete by slicing -> The feature will be replaced by an abstract feature to keep the functionality of the or/alternative-group and by doing so keep the logic of the feature diagram.
-You can also choose to delete without slicing. Doing this will add the children of the deleted feature to the parent of the deleted feature. You will however lose the functionality of the or/alternative-group. 
-
+However, if that feature is deleted through the means of slicing, then the logic will be changed as little as possible. If you want to know more about how exactly slicing works you can read up more on it [here](http://www.isf.cs.tu-bs.de/cms/team/thuem/papers/2016-SPLC-Krieter.pdf).
