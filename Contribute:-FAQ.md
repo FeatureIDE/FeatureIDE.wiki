@@ -30,3 +30,10 @@ Select the file model.xml in Package Explorer and open the context menu > Featur
 
 Select or open your feature model and then choose "File" > "Save As" or "File" > "Print". The later option requires that you have an PDF printer installed and have a program to crop PDFs (such as Adobe Acrobat). 
 Note, that you can change the layout of the feature model since FeatureIDE 2.6 using "Set Layout" in the context menu of the feature model editor. There are pre-defined layouts, but you can also manually move features for compact positioning.
+
+**I want to contribute to the Wiki.**
+1. Fork the FeatureIDE-Projekt
+2. Clone the wiki of your fork (`git clone https://github.com/<your namespace>/FeatureIDE.wiki.git`)
+3. In your local git repository execute `git pull https://github.com/FeatureIDE/FeatureIDE.wiki.git`
+4. Edit them locally or execute `git push` to edit them directly in GitHub
+5. Contact the <a href="mailto:thomas.thuem@uni-ulm.de,chico.sundermann@tu-bs.de,tobias.hess@uni-ulm.de,sebastian.krieter@ovgu.de">team</a> and point them towards your contribution.
