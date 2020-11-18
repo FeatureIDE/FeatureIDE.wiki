@@ -1,5 +1,5 @@
 <!-- Breadcrumb -->
-[**Background**](https://github.com/FeatureIDE/FeatureIDE/wiki#background) » [**Background: Partial Feature Projects**](https://github.com/FeatureIDE/FeatureIDE/wiki/Background:-Slicing)
+[**Background**](https://github.com/FeatureIDE/FeatureIDE/wiki#background) » [**Background: Partial Feature Projects**](https://github.com/FeatureIDE/FeatureIDE/wiki/Background:-Partial-Feature-Projects)
 
 <!-- Introduction -->
 FeatureIDE supports the derivation of subset software product lines through Partial Feature Projects with [FeatureHouse](https://github.com/FeatureIDE/FeatureIDE/tree/develop/plugins/de.ovgu.featureide.core.featurehouse) and [Antenna](https://github.com/FeatureIDE/FeatureIDE/tree/develop/plugins/de.ovgu.featureide.core.antenna). In this article, we explain what a Partial Feature Project is and how it is created in FeatureIDE. 
