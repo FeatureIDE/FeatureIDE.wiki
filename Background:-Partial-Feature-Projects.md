@@ -19,3 +19,13 @@ Deriving Partial Feature Projects in FeatureIDE is very simple.
 
 ## What is a Partial Feature Project?
 A Partial Feature Project is a subset of a Feature Project that is created with a partial configuration. This Partial Feature Project "locks in" all selections made in the configuration that is used to derive it and removes Features (and their corresponding assets) that were deselected. Thus, the set of products is a subset of the set of products of the original Feature Project.
+
+## Implementing Derivation of Partial Feature Projects (for FeatureIDE developers)
+
+Since the mapping between features in the feature model and code differs between composers, the derivation of Partial Feature Projects needs to be implemented by each composer separately. Currently this process is only supported by the composers [FeatureHouse](https://github.com/FeatureIDE/FeatureIDE/tree/develop/plugins/de.ovgu.featureide.core.featurehouse) and [Antenna](https://github.com/FeatureIDE/FeatureIDE/tree/develop/plugins/de.ovgu.featureide.core.antenna). To add this functionality to another composer, follow these steps:
+
+1. The method `buildPartialFeatureProjectAssets()` from the Interface `IComposerExtensionClass` must be implemented in the composer class. This method has to removes all assets that are dead after deselected features are removed from the feature model.
+
+2. To make the derivation process usable via the context menu, the new composer must be added to the `plugin.xml` file of the package `de.ovgu.featureide.ui`. Add another entry analogous to the other entries with the new composer id.
+
+![addtocontextmenu](https://user-images.githubusercontent.com/32126695/99561096-e8260000-29c6-11eb-93d1-ac21ef4e437a.png)
