@@ -18,7 +18,8 @@ Deriving Partial Feature Projects in FeatureIDE is very simple.
 3. Wait for the derivation process to complete. A new project is created with the name of the configuration and a timestamp.
 
 ## What is a Partial Feature Project?
-A Partial Feature Project is a subset of a Feature Project that is created with a partial configuration. This Partial Feature Project "locks in" all selections made in the configuration that is used to derive it and removes Features (and their corresponding assets) that were deselected. Thus, the set of products is a subset of the set of products of the original Feature Project.
+A Partial Feature Project is a subset of a Feature Project that is created with a partial configuration. This Partial Feature Project "locks in" all selections made in the configuration that is used to derive it and removes Features (and their corresponding assets) that were deselected. Thus, the set of products is a subset of the set of products of the original Feature Project. For more information, take a look at this [thesis about Subset Software Product Lines in FeatureIDE](https://github.com/PaulWestphal/FeatureIDE-subsetSPL/blob/develop/thesis.pdf).
+
 
 ## Implementing Derivation of Partial Feature Projects (for FeatureIDE developers)
 
