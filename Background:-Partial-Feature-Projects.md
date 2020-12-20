@@ -23,10 +23,32 @@ A Partial Feature Project is a subset of a Feature Project that is created with 
 
 ## Implementing Derivation of Partial Feature Projects (for FeatureIDE developers)
 
-Since the mapping between features in the feature model and code differs between composers, the derivation of Partial Feature Projects needs to be implemented by each composer separately. Currently this process is only supported by the composers [FeatureHouse](https://github.com/FeatureIDE/FeatureIDE/tree/develop/plugins/de.ovgu.featureide.core.featurehouse) and [Antenna](https://github.com/FeatureIDE/FeatureIDE/tree/develop/plugins/de.ovgu.featureide.core.antenna). To add this functionality to another composer, follow these steps:
+When a Partial Feature Project is derived in FeatureIDE, code that is dead due to the removal of deselected Features is removed from the Project. Since the mapping between features in the feature model and code differs between composers, the derivation of Partial Feature Projects needs to be implemented by each composer separately. Currently this process is only supported by the composers [FeatureHouse](https://github.com/FeatureIDE/FeatureIDE/tree/develop/plugins/de.ovgu.featureide.core.featurehouse) and [Antenna](https://github.com/FeatureIDE/FeatureIDE/tree/develop/plugins/de.ovgu.featureide.core.antenna). To add this functionality to another composer, follow these steps:
 
 1. The method `buildPartialFeatureProjectAssets()` from the Interface `IComposerExtensionClass` must be implemented in the composer class. This method has to removes all assets that are dead after deselected features are removed from the feature model.
 
 2. To make the derivation process usable via the context menu, the new composer must be added to the `plugin.xml` file of the package `de.ovgu.featureide.ui`. Add another entry analogous to the other entries with the new composer id.
 
 ![addtocontextmenu](https://user-images.githubusercontent.com/32126695/99561096-e8260000-29c6-11eb-93d1-ac21ef4e437a.png)
+
+
+## Example Derivation of Partial Feature Project in FeatureIDE using Antenna
+
+In this section, we show the expected behaviour of the derivation process with a simple example.
+
+![partialconfig](https://user-images.githubusercontent.com/32126695/102721188-95a76e80-42f9-11eb-93a2-a7a80bebb6b6.png)
+
+This is the partial configuration that will be used to derive a Partial Feature Project.
+
+| ![code_before](https://user-images.githubusercontent.com/32126695/102721189-97713200-42f9-11eb-8fca-f05ce3f95633.png) | ![code_after](https://user-images.githubusercontent.com/32126695/102721190-9a6c2280-42f9-11eb-9cc4-0353b5bfa996.png) |
+|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
+
+This is the code of the base Feature Project (left) and the newly derived Partial Feature Project (right). All codeblocks that were made unreachable due to the removal of `Wonderful` and `Question_Mark` were removed.
+
+
+| ![featuremodel_before](https://user-images.githubusercontent.com/32126695/102721192-9cce7c80-42f9-11eb-9319-12bfe5a90bc2.png) | ![featuremodel_after](https://user-images.githubusercontent.com/32126695/102721196-9fc96d00-42f9-11eb-9515-294dc1e610c1.png) |
+|-------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|
+
+This is the feature model of the base Feature Project (left) and the newly derived Partial Feature Project (right). The features `Wonderful` and `Question_Mark` were removed. A new constraint was created to ensure the selection of all previously selected features; in this case this is only `World`. Since `Exclamation_Mark` is the only remaining feature of its alternative group, it was set to **mandatory**.
+It is important to note that new defects may arise as a result of the derivation process, this is to be expected and has to be resolved manually.
+
