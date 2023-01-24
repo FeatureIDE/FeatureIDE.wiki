@@ -35,7 +35,7 @@ If you aim to use only feature model and configuration editor and you are not in
    
    It is recommended to use a folder that is not indexed by Windows as this may cause weird interactions with git.
 5. Install required plug-ins:
-   - Install [FeatureIDE](http://featureide.cs.ovgu.de/update/v3/) 
+   - Install [FeatureIDE](https://featureide.uni-ulm.de/update/v3/) 
 
      <img src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/Installation/featureide-pure.png">
      
